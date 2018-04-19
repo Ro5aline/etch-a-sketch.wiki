@@ -76,5 +76,5 @@ Include a copy of the Arduino code, and a copy of your Server and client-side co
 * [Client Code](https://github.com/Ro5aline/etch-a-sketch/blob/master/public/client.js)
 * [Server Code](https://github.com/Ro5aline/etch-a-sketch/blob/master/server.js)
 * [Arduino Code](https://github.com/Ro5aline/etch-a-sketch/blob/master/sensorCode/sensorCode.ino)
-
+![](https://github.com/Ro5aline/etch-a-sketch/blob/master/IMG_1813.JPG)
 ## [Lab6 Youtube](https://youtu.be/ki1FlJ_rtMk)
